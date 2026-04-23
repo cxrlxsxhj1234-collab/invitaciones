@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+qrcode
+pillow
+python-multipart
+gunicorn
